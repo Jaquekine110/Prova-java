@@ -9,7 +9,7 @@ public class Biblioteca {
     /**
      * Método principal para rodar a simulação.
      */
-    public static void main(String[] args) {
+    public static void Main(String[] args) {
         // Criando usuário
         Usuario u1 = new Usuario("Leila", 657);
 
@@ -26,4 +26,5 @@ public class Biblioteca {
         System.out.println("Multa total do " + u1.getNome() + ": R$" + u1.getMulta());
     }
 }
+
 
